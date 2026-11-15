@@ -4,7 +4,7 @@ Price Sultane est un outil autonome pour composer des chevalets porte-prix, opti
 
 - **Application en ligne :** https://bizc0m.github.io/Price-Sultane/
 - **Guide d’utilisation :** https://bizc0m.github.io/Price-Sultane/usage.html
-- **Version :** 1.02 · **Build :** 2
+- **Version :** 1.03 · **Build :** 3
 
 ## Utilisation
 
